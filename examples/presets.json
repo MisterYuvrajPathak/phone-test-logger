@@ -1,0 +1,22 @@
+{
+  "presets": [
+    {
+      "name": "Listening test",
+      "title": "Flight ad listening test",
+      "conditions": "No flight search, same account, home WiFi",
+      "waitDays": 2
+    },
+    {
+      "name": "Battery drain",
+      "title": "Battery 100 to 20 percent",
+      "conditions": "Brightness 70 percent, WiFi on, 1080p video",
+      "waitDays": 0
+    },
+    {
+      "name": "Charging race",
+      "title": "0 to 50 percent charging",
+      "conditions": "Original charger, room temperature, screen off",
+      "waitDays": 0
+    }
+  ]
+}

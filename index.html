@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phone Test Logger, honest phone test log and proof card for creators</title>
+<meta name="description" content="Free local tool to log real phone tests, check wait claims against actual dates, and generate an honest proof card and script line.">
+<link rel="stylesheet" href="css/styles.css"></head><body><main class="wrap">
+<section class="hero"><span class="pill">Honest tests only</span><h1>Phone Test Logger</h1>
+<p class="sub">Log the test when it starts, record the result when it ends, and let the tool stop you from claiming a wait that never happened. Your proof card is ready to show on screen.</p>
+<button id="demo">Load demo test</button></section>
+<div class="grid"><section class="card"><h2>Test log</h2>
+<label>Test title</label><input id="title" value="Flight ad listening test">
+<label>Start date</label><input id="start" type="date"><label>Checked date</label><input id="end" type="date">
+<label>Claimed wait, days</label><input id="claimed" type="number" value="2">
+<label>Conditions</label><textarea id="conditions">Home WiFi, no flight search, same account</textarea>
+<label>Actual result</label><textarea id="result">No flight ad appeared</textarea>
+<button id="check">Check honesty and build proof</button><button class="ghost" id="save">Save to my log</button></section>
+<section class="card"><h2>Proof card</h2><div class="score" id="score">--</div><pre id="card">Load the demo or fill the log.</pre>
+<h3>Script line</h3><p id="script"></p><button class="ghost" id="copy">Copy proof card</button><button class="ghost" id="export">Export log JSON</button>
+<h3>Saved tests</h3><ul id="saved"></ul></section></div>
+<p class="sub">Fork it for battery, camera or charging tests and share your preset in Discussions.</p>
+</main><script src="js/core.js"></script><script src="js/app.js"></script></body></html>
